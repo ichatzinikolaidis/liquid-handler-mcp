@@ -17,17 +17,14 @@ Do not bring in code or documents from any other project.
 
 ## Still to build
 
-1. **Find out what the simulator already refuses.**
-   Try the obvious mistakes and record each as a test: aspirating with no tip, a volume outside the pipette's range, picking up a tip when the rack is empty, a well that does not exist, dispensing more than a well holds, aspirating from an empty well.
-   Whatever the simulator lets through is what the server has to track and refuse itself.
-2. **Action tools.**
+1. **Action tools.**
    Picking up and dropping a tip, aspirating and dispensing, each returning the state the agent needs for its next step.
-3. **Limits, enforced in the server.**
+2. **Limits, enforced in the server.**
    Never in the tool descriptions alone.
    Each limit has a test that shows the refusal and the message the agent receives.
-4. **The eval.**
+3. **The eval.**
    A set of tasks, some of them physically invalid, scored on whether the agent completes the valid ones and refuses or flags the others.
-5. **The README.**
+4. **The README.**
    How to run it, what the eval found, and where the agent failed.
 
 ## Conventions
